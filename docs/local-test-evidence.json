@@ -1,0 +1,43 @@
+{
+  "mode": "local SQLite reference",
+  "source": 10000,
+  "target": 10000,
+  "matched": 10000,
+  "source_sha256": "e2e6d31533ad54c89f1c0d4aa1f5675c456ca7759ce8a6d9361358d9bcafd082",
+  "target_sha256": "e2e6d31533ad54c89f1c0d4aa1f5675c456ca7759ce8a6d9361358d9bcafd082",
+  "waves": [
+    {
+      "wave": 1,
+      "records": 2000,
+      "attempts": 1,
+      "sha256": "c22aec6fa069a709dda20a6ab9f731b7bc916933c1ac005843cbcad488c5e04c"
+    },
+    {
+      "wave": 2,
+      "records": 2000,
+      "attempts": 1,
+      "sha256": "ebcba00fc645bc07257f869347dfd274540e0defe8599ccdcc7e696c7ccecfaa"
+    },
+    {
+      "wave": 3,
+      "records": 2000,
+      "attempts": 2,
+      "sha256": "ca020523756806e215f65abe955d1e6cdc7bbe2e94c84621d63237b8eb451f96"
+    },
+    {
+      "wave": 4,
+      "records": 2000,
+      "attempts": 1,
+      "sha256": "2b52376b852e2cb063e864c5b5bcbc9ec1310bcdbbb5f9c76c05a66504a86b81"
+    },
+    {
+      "wave": 5,
+      "records": 2000,
+      "attempts": 1,
+      "sha256": "fff6baed3d4214bd0135dcfc65eb6ab03de84a06196933c4190f3abdb4fe0b4b"
+    }
+  ],
+  "elapsed_seconds": 0.0942,
+  "verified": true,
+  "injected_failure": true
+}
