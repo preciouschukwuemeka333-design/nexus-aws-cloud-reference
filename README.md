@@ -1,6 +1,6 @@
-# NEXUS Global Enterprise — AWS migration reference
+# NEXUS AWS Migration Reference
 
-Reference edition, separate from the learner's future independent build. 10,000 fictional customer records. No real customer data, credentials, paid resources, or claims of live AWS deployment.
+This reference project demonstrates how to migrate and reconcile 10,000 fictional customer records. It runs locally and does not use live AWS infrastructure, real customer data, or credentials.
 
 ## Start here (no installation)
 Open `web/index.html` in any modern browser. Run migration, inject failure, reset or export evidence. This is an in-memory browser demonstration, not a connection to AWS. Import `docs/local-test-evidence.json` to display the actual Python run report.
@@ -12,7 +12,7 @@ python migration.py --inject-failure
 ```
 On Windows, `py` can replace `python`. Generated `output/` contains the source and target SQLite databases, JSON Lines export and reconciliation report. This intentionally resets its own synthetic tables. Never point it at a real database.
 
-## Optional cloud lab — not deployed or verified
+## Optional cloud lab (not deployed or verified)
 Read `docs/AWS-LAB.md` before running anything. AWS charges can apply; no cloud deployment is required to run the reference. The SAM template creates a private S3 bucket, DynamoDB table, a restricted-concurrency Lambda function and log group. Invoke privately via IAM, not a public endpoint. The cloud code is not integration tested. Production rollout needs security review, operational controls, load testing and a business-specific migration strategy.
 
 ## Optional Docker
